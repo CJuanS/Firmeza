@@ -26,11 +26,11 @@ autenticación y autorización mediante Identity y JWT, con roles diferenciados.
 - Firmeza.Infrastructure
 
 ## Usuarios por defecto
-- Admin  
+- **Admin**  
   Email: admin@firmeza.com  
   Password: Admin123*
 
-- User  
+- **User**  
   Email: user@firmeza.com  
   Password: User123*
 
@@ -39,6 +39,22 @@ Requiere Docker Desktop.
 
 ```bash
 docker compose up --build
+````
 
+La API estará disponible en:
 
-Author: Juan Cabrera, Github: CJuanS
+```
+http://localhost:8080/swagger
+```
+
+## Notas
+
+* El proyecto aplica Clean Architecture.
+* El backend está dockerizado junto con la base de datos.
+* El frontend Admin y Client se ejecutan fuera de Docker.
+
+---
+
+## Author
+
+**Juan Cabrera** - Github: CJuanS
