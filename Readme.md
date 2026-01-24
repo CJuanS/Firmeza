@@ -39,3 +39,6 @@ Requiere Docker Desktop.
 
 ```bash
 docker compose up --build
+
+
+Author: Juan Cabrera, Github: CJuanS
