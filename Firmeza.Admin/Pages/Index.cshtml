@@ -1,0 +1,30 @@
+﻿@page
+@model Firmeza.Admin.Pages.IndexModel
+
+<h2 class="mb-4">Dashboard</h2>
+
+<div class="row">
+    <div class="col-md-6">
+        <div class="card mb-3">
+            <div class="card-body">
+                <h5 class="card-title">Productos</h5>
+                <p class="display-6">@Model.TotalProducts</p>
+                <a asp-page="/Products/Index" class="btn btn-outline-primary">
+                    Gestionar productos
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6">
+        <div class="card mb-3">
+            <div class="card-body">
+                <h5 class="card-title">Clientes</h5>
+                <p class="display-6">@Model.TotalClients</p>
+                <a asp-page="/Clients/Index" class="btn btn-outline-primary">
+                    Gestionar clientes
+                </a>
+            </div>
+        </div>
+    </div>
+</div>

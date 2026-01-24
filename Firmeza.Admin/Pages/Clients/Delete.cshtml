@@ -1,0 +1,21 @@
+﻿@page "{id:guid}"
+@model Firmeza.Admin.Pages.Clients.DeleteModel
+
+<div class="card border-danger">
+    <div class="card-body">
+        <h3 class="text-danger mb-3">Eliminar Cliente</h3>
+
+        <p>¿Estás seguro de que deseas eliminar este cliente?</p>
+        
+        <ul class="list-unstyled">
+            <li> <strong>Nombre completo: </strong>@Model.Client.FullName</li>
+            <li><strong>Email:</strong> @Model.Client.Email</li>
+        </ul>
+
+        <form method="post">
+            <input type="hidden" asp-for="Client.Id" />
+            <button class="btn btn-danger">Sí, eliminar</button>
+            <a asp-page="Index" class="btn btn-secondary">Cancelar</a>
+        </form>
+    </div>
+</div>

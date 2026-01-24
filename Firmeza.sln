@@ -1,0 +1,51 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Firmeza.Application", "Firmeza.Application\Firmeza.Application.csproj", "{1EEDE10B-E1A1-4387-9F10-6DF143B2FB0D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Firmeza.Domain", "Firmeza.Domain\Firmeza.Domain.csproj", "{E27212A7-1B65-4A61-B972-2F0AB0F1F165}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Firmeza.Infrastructure", "Firmeza.Infrastructure\Firmeza.Infrastructure.csproj", "{05C874C8-C031-4D25-AAFD-8619B3DA88BF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Firmeza.Admin", "Firmeza.Admin\Firmeza.Admin.csproj", "{A4F56855-8FB2-452A-85AB-B80DF98C3BA5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Firmeza.API", "Firmeza.API\Firmeza.API.csproj", "{B6128388-C997-4AFA-9838-4CDF1371219B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Firmeza.Client", "Firmeza.Client\Firmeza.Client.csproj", "{92BA26F1-A71B-40C3-9EAE-9F0CDD512A25}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{19D8E892-F5F5-4C93-AD0B-E845F1148EBA}"
+	ProjectSection(SolutionItems) = preProject
+		compose.yaml = compose.yaml
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1EEDE10B-E1A1-4387-9F10-6DF143B2FB0D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1EEDE10B-E1A1-4387-9F10-6DF143B2FB0D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1EEDE10B-E1A1-4387-9F10-6DF143B2FB0D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1EEDE10B-E1A1-4387-9F10-6DF143B2FB0D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E27212A7-1B65-4A61-B972-2F0AB0F1F165}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E27212A7-1B65-4A61-B972-2F0AB0F1F165}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E27212A7-1B65-4A61-B972-2F0AB0F1F165}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E27212A7-1B65-4A61-B972-2F0AB0F1F165}.Release|Any CPU.Build.0 = Release|Any CPU
+		{05C874C8-C031-4D25-AAFD-8619B3DA88BF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{05C874C8-C031-4D25-AAFD-8619B3DA88BF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{05C874C8-C031-4D25-AAFD-8619B3DA88BF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{05C874C8-C031-4D25-AAFD-8619B3DA88BF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A4F56855-8FB2-452A-85AB-B80DF98C3BA5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A4F56855-8FB2-452A-85AB-B80DF98C3BA5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A4F56855-8FB2-452A-85AB-B80DF98C3BA5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A4F56855-8FB2-452A-85AB-B80DF98C3BA5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B6128388-C997-4AFA-9838-4CDF1371219B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B6128388-C997-4AFA-9838-4CDF1371219B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B6128388-C997-4AFA-9838-4CDF1371219B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B6128388-C997-4AFA-9838-4CDF1371219B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{92BA26F1-A71B-40C3-9EAE-9F0CDD512A25}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{92BA26F1-A71B-40C3-9EAE-9F0CDD512A25}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{92BA26F1-A71B-40C3-9EAE-9F0CDD512A25}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{92BA26F1-A71B-40C3-9EAE-9F0CDD512A25}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

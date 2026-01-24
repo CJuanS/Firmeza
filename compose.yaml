@@ -1,0 +1,31 @@
+﻿version: "3.9"
+
+services:
+  postgres:
+    image: postgres:15
+    container_name: firmeza-db
+    environment:
+      POSTGRES_DB: FirmezaDb
+      POSTGRES_USER: firmeza
+      POSTGRES_PASSWORD: firmeza123
+    ports:
+      - "5432:5432"
+    volumes:
+      - firmeza_data:/var/lib/postgresql/data
+
+  api:
+    build:
+      context: .
+      dockerfile: Firmeza.API/Dockerfile
+    container_name: firmeza-api
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ConnectionStrings__DefaultConnection: Host=postgres;Port=5432;Database=FirmezaDb;Username=firmeza;Password=firmeza123
+      ASPNETCORE_URLS: http://+:8080
+    ports:
+      - "8080:8080"
+    depends_on:
+      - postgres
+
+volumes:
+  firmeza_data:

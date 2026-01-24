@@ -1,0 +1,33 @@
+﻿@page
+@model LoginModel
+
+<div class="row justify-content-center">
+    <div class="col-md-4">
+        <div class="card shadow">
+            <div class="card-body">
+                <h3 class="text-center mb-4">Iniciar sesión</h3>
+
+                <form method="post">
+                    <div class="mb-3">
+                        <label class="form-label">Email</label>
+                        <input asp-for="Email" class="form-control" type="email" />
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Contraseña</label>
+                        <input asp-for="Password" class="form-control" type="password" />
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100">
+                        Entrar
+                    </button>
+                    <div class="text-center mt-3">
+                        <a asp-page="/Register">Crear una cuenta</a>
+                    </div>
+                </form>
+
+                <div asp-validation-summary="All" class="text-danger mt-3"></div>
+            </div>
+        </div>
+    </div>
+</div>

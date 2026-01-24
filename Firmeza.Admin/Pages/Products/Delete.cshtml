@@ -1,0 +1,19 @@
+﻿@page
+@model Firmeza.Admin.Pages.Products.DeleteModel
+
+<div class="card border-danger">
+    <div class="card-body">
+        <h3 class="text-danger mb-3">Eliminar producto</h3>
+
+        <p>
+            ¿Seguro que deseas eliminar el producto
+            <strong>@Model.Product.Name</strong>?
+        </p>
+
+        <form method="post">
+            <input type="hidden" asp-for="Product.Id" />
+            <button class="btn btn-danger">Sí, eliminar</button>
+            <a asp-page="Index" class="btn btn-secondary">Cancelar</a>
+        </form>
+    </div>
+</div>

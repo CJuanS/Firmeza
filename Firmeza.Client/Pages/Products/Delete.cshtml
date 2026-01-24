@@ -1,0 +1,14 @@
+﻿@page
+@model DeleteModel
+
+<h1>Eliminar Producto</h1>
+
+<p>¿Seguro que deseas eliminar el producto <strong>@Model.Name</strong>?</p>
+
+<form method="post">
+    <input type="hidden" asp-for="Id" />
+    <button type="submit">Sí, eliminar</button>
+    <a asp-page="/Products">Cancelar</a>
+</form>
+
+<div asp-validation-summary="All"></div>
